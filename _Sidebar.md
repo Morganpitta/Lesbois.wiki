@@ -1,7 +1,5 @@
 ### [Home](Home)
-
 ---
-
 ### Power Types
 * [Action on Coin](Action-on-Coin)
 * [Action on Key Release](Action-on-Key-Release)
@@ -10,9 +8,7 @@
 * [Double Jump](Double-Jump)
 * [Drag Modifier](Drag-Modifier)
 * [Parry](Parry)
-
 ---
-
 ### Actions
 * [Possess](Possess)
 * [Grapple](Grapple)
@@ -21,9 +17,7 @@
 * [Toss Coin](Toss-Coin)
 * [Un Grapple](Un-Grapple)
 * [Un Possess](Un-Possess)
-
 ---
-
 ### Conditions
 * [Grappling](Grappling)
 * [Parrying](Parrying)
