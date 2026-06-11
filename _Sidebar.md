@@ -1,4 +1,6 @@
-[Home](Home)
+### [Home](Home)
+
+---
 
 ### Power Types
 * [Action on Coin](Action-on-Coin)
