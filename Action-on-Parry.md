@@ -1,6 +1,6 @@
 [Power Type](https://origins.readthedocs.io/en/latest/types/power_types/)
 
-Executes an [Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/) when the player successfully parries an attack. This can be filtered to only trigger on specific types of damage.
+Executes an [Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/) when the player successfully parries an attack.
 
 Type ID: `lesbois:action_on_parry`
 
