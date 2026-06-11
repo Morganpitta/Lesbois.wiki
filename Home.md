@@ -23,4 +23,4 @@ Here are the following datapack changes:
 ### Conditions
 * [Grappling](Grappling)
 * [Parrying](Parrying)
-* [Possessed](Possessed)
+* [Possessing Entity](Possessing-Entity)
