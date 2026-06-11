@@ -1,6 +1,6 @@
 [Entity Condition Type](https://origins.readthedocs.io/en/latest/types/entity_condition_types/)
 
-Returns whether or not the current entity has a grapple hook.
+Checks if the entity is currently grappling.
 
 Type ID: `lesbois:grappling`
 
