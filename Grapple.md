@@ -17,7 +17,7 @@ Field | Type | Default | Description
 ### Example
 
 ```json
-"bi_entity_action": {
+"entity_action": {
     "type": "lesbois:grapple",
     "max_distance": 35.0,
     "pull_speed": 1.5,
