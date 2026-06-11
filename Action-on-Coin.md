@@ -1,5 +1,3 @@
-# Action on Coin
-
 [Power Type](https://origins.readthedocs.io/en/latest/types/power_types/)
 
 Executes an [Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/) when the player successfully hits a coin
