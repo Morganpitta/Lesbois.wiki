@@ -9,12 +9,12 @@
 * [Drag Modifier](Drag-Modifier)
 * [Parry](Parry)
 * [Speedometer](Speedometer)
+* [Shockwave](Shockwave)
 
 ### Actions
 * [Possess](Possess)
 * [Grapple](Grapple)
 * [Possessed Entity Action](Possessed-Entity-Action)
-* [Shockwave](Shockwave)
 * [Toss Coin](Toss-Coin)
 * [Un Grapple](Un-Grapple)
 * [Un Possess](Un-Possess)
