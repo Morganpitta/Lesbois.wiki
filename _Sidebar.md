@@ -8,6 +8,7 @@
 * [Double Jump](Double-Jump)
 * [Drag Modifier](Drag-Modifier)
 * [Parry](Parry)
+* [Speedometer](Speedometer)
 
 ### Actions
 * [Possess](Possess)
