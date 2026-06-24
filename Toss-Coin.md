@@ -9,7 +9,7 @@ Type ID: `lesbois:toss_coin`
 Field | Type | Default | Description
 ---|---|---|---
 `speed` | [Double](https://origins.readthedocs.io/en/latest/types/data_types/float/) | `1.0` | The horizontal velocity applied to the tossed coin.
-`height` | [Double](https://origins.readthedocs.io/en/latest/types/data_types/float/) | `1.0` | The vertical velocity applied to the tossed coin.
+`height` | [Double](https://origins.readthedocs.io/en/latest/types/data_types/float/) | `0.7` | The vertical velocity applied to the tossed coin.
 
 ### Example
 
