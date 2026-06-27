@@ -6,7 +6,11 @@ Type ID: `lesbois:parry`
 
 ### Fields
 
-*None.*
+Field | Type | Default | Description
+---|---|---|---
+`max_duration_ticks` | [Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/) | `20` | Duration in ticks the user can hold the parry for
+`failed_falter_ticks` | [Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/) | `40` | Duration in ticks the user is faltered for if they fail a parry
+`success_falter_ticks` | [Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/) | `40` | Duration in ticks the attacker is faltered for on a successful parry
 
 ### Example
 
