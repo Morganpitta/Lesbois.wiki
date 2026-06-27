@@ -17,6 +17,9 @@ Field | Type | Default | Description
 ```json
 {
     "type": "lesbois:parry",
+    "max_duration_ticks": 20,
+    "failed_falter_ticks": 40,
+    "success_falter_ticks": 60,
     "condition": {
         "type": "origins:equipped_item",
         "equipment_slot": "offhand",
