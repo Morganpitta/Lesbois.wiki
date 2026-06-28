@@ -10,6 +10,7 @@
 * [Parry](Parry)
 * [Speedometer](Speedometer)
 * [Shockwave](Shockwave)
+* [Wings](Wings)
 
 ### Actions
 * [Possess](Possess)
