@@ -17,10 +17,10 @@ Field | Type | Default | Description
 
 ```json
 {
-  "type": "lesbois:wings",
+  "type": "lebois:wings",
   "acceleration": 0.15,
   "max_speed": 1.0,
   "boost": 0.035,
-  "texture": "lesbois:textures/entity/wings.png"
+  "texture": "lebois:textures/entity/wings.png"
 }
 ```
