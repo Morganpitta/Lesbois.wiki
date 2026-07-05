@@ -2,7 +2,7 @@
 
 Disables the hunger for the player while the power is active.
 
-Type ID: `lesbois:disable_hunger`
+Type ID: `lebois:disable_hunger`
 
 ### Fields
 
@@ -12,7 +12,7 @@ Type ID: `lesbois:disable_hunger`
 
 ```json
 {
-    "type": "lesbois:disable_hunger",
+    "type": "lebois:disable_hunger",
     "condition": {
         "type": "origins:submerged_in",
         "fluid": "minecraft:water"
