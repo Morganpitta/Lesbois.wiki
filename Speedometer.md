@@ -2,7 +2,7 @@
 
 Adds a speedometer HUD to the player
 
-Type ID: `lesbois:speedometer`
+Type ID: `lebois:speedometer`
 
 ### Fields
 
@@ -12,6 +12,6 @@ Type ID: `lesbois:speedometer`
 
 ```json
 {
-  "type": "lesbois:speedometer"
+  "type": "lebois:speedometer"
 }
 ```
