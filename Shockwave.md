@@ -3,7 +3,7 @@
 Releases a shockwave based on the player's current speed. 
 Does nothing if their speed is below the minimum threshold.
 
-Type ID: `lesbois:shockwave`
+Type ID: `lebois:shockwave`
 
 ### Fields
 
@@ -19,7 +19,7 @@ Field | Type | Default | Description
 
 ```json
 {
-  "type": "lesbois:shockwave",
+  "type": "lebois:shockwave",
   "min_speed": 2.4,
   "distance": 10,
   "damage": 0.5,
