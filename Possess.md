@@ -3,7 +3,7 @@
 Allows the actor to possess the target entity.
 Does nothing if the actor isn't a player or if the entity isn't a Mob.
 
-Type ID: `lesbois:possess`
+Type ID: `lebois:possess`
 
 ### Fields
 
@@ -13,6 +13,6 @@ Type ID: `lesbois:possess`
 
 ```json
 "bi_entity_action": {
-    "type": "lesbois:possess"
+    "type": "lebois:possess"
 }
 ```
