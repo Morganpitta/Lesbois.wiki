@@ -1,4 +1,4 @@
-# Welcome to the Lesbois wiki!
+# Welcome to the Lebois wiki!
 
 Here are the following datapack changes:
 
