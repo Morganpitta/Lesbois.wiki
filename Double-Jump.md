@@ -2,7 +2,7 @@
 
 Allows the player to double jump.
 
-Type ID: `lesbois:double_jump`
+Type ID: `lebois:double_jump`
 
 ### Fields
 
@@ -15,7 +15,7 @@ Field | Type | Default | Description
 
 ```json
 {
-    "type": "lesbois:double_jump",
+    "type": "lebois:double_jump",
     "double_jumps": 2,
     "height": 1.5
 }
