@@ -2,7 +2,7 @@
 
 Checks if the player is currently possessing a mob.
 
-Type ID: `lesbois:possessing_entity`
+Type ID: `lebois:possessing_entity`
 
 ### Fields
 
@@ -14,13 +14,13 @@ Field | Type | Default | Description
 
 ```json
 "condition": {
-    "type": "lesbois:possessing_entity"
+    "type": "lebois:possessing_entity"
 }
 ```
 
 ```json
 "condition": {
-    "type": "lesbois:possessing_entity",
+    "type": "lebois:possessing_entity",
     "entity_condition": {
         "type": "origins:entity_type",
         "entity_type": "minecraft:zombie"
