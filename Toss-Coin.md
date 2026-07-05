@@ -2,7 +2,7 @@
 
 Tosses a coin.
 
-Type ID: `lesbois:toss_coin`
+Type ID: `lebois:toss_coin`
 
 ### Fields
 
@@ -15,7 +15,7 @@ Field | Type | Default | Description
 
 ```json
 "entity_action": {
-    "type": "lesbois:toss_coin",
+    "type": "lebois:toss_coin",
     "speed": 1.5,
     "height": 1.2
 }
