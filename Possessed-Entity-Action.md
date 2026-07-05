@@ -2,7 +2,7 @@
 
 Executes an action on the mob currently being possessed by the player.
 
-Type ID: `lesbois:possessed_entity_action`
+Type ID: `lebois:possessed_entity_action`
 
 ### Fields
 
@@ -14,7 +14,7 @@ Field | Type | Default | Description
 
 ```json
 "entity_action": {
-    "type": "lesbois:possessed_entity_action",
+    "type": "lebois:possessed_entity_action",
     "entity_action": {
         "type": "origins:damage",
         "amount": 4.0,
