@@ -2,7 +2,7 @@
 
 Allows the player to parry. See [Action on Parry](Action-on-Parry) for executing an action on a successful parry.
 
-Type ID: `lesbois:parry`
+Type ID: `lebois:parry`
 
 ### Fields
 
@@ -16,7 +16,7 @@ Field | Type | Default | Description
 
 ```json
 {
-    "type": "lesbois:parry",
+    "type": "lebois:parry",
     "max_duration_ticks": 20,
     "failed_falter_ticks": 40,
     "success_falter_ticks": 60,
@@ -28,7 +28,8 @@ Field | Type | Default | Description
             "ingredient": {
                 "item": "minecraft:shield"
             }
-        }
+        },
+        "inverted": true
     }
 }
 ```
