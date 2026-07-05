@@ -2,7 +2,7 @@
 
 Executes an [Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/) when the player releases a specified active keybinding.
 
-Type ID: `lesbois:action_on_key_release`
+Type ID: `lebois:action_on_key_release`
 
 ### Fields
 
@@ -15,7 +15,7 @@ Field | Type | Default | Description
 
 ```json
 {
-    "type": "lesbois:action_on_key_release",
+    "type": "lebois:action_on_key_release",
     "key": {
         "key": "key.origins.primary_active"
     },
