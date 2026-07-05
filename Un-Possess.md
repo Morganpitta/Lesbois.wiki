@@ -2,7 +2,7 @@
 
 Makes the entity unpossess their current entity.
 
-Type ID: `lesbois:un_possess`
+Type ID: `lebois:un_possess`
 
 ### Fields
 
@@ -12,5 +12,5 @@ Type ID: `lesbois:un_possess`
 
 ```json
 "entity_action": {
-    "type": "lesbois:un_possess"
+    "type": "lebois:un_possess"
 }
