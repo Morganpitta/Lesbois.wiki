@@ -12,5 +12,5 @@ Type ID: `lesbois:grappling`
 
 ```json
 "condition": {
-    "type": "lesbois:grappling"
+    "type": "lebois:grappling"
 }
