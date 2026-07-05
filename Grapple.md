@@ -2,7 +2,7 @@
 
 Launches a grapple hook
 
-Type ID: `lesbois:grapple`
+Type ID: `lebois:grapple`
 
 ### Fields
 
@@ -19,7 +19,7 @@ Field | Type | Default | Description
 
 ```json
 "entity_action": {
-    "type": "lesbois:grapple",
+    "type": "lebois:grapple",
     "max_distance": 35.0,
     "pull_speed": 1.5,
     "damping": 0.05
