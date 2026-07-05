@@ -14,7 +14,7 @@ Field | Type | Default | Description
 
 ```json
 {
-    "type": "lesbois:action_on_coin",
+    "type": "lebois:action_on_coin",
     "entity_action": {
         "type": "origins:strike_lightning"
     }
