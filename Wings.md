@@ -2,7 +2,7 @@
 
 Gives the player wings
 
-Type ID: `lesbois:wings`
+Type ID: `lebois:wings`
 
 ### Fields
 
