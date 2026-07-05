@@ -2,7 +2,7 @@
 
 Executes an [Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/) when the player successfully parries an attack. See [Parry](Parry)
 
-Type ID: `lesbois:action_on_parry`
+Type ID: `lebois:action_on_parry`
 
 ### Fields
 
@@ -15,7 +15,7 @@ Field | Type | Default | Description
 
 ```json
 {
-    "type": "lesbois:action_on_parry",
+    "type": "lebois:action_on_parry",
     "damage_condition": {
         "type": "origins:projectile"
     },
