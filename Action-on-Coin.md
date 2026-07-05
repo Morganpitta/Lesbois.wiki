@@ -2,7 +2,7 @@
 
 Executes an [Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/) when the player successfully hits a coin
 
-Type ID: `lesbois:action_on_coin`
+Type ID: `lebois:action_on_coin`
 
 ### Fields
 
