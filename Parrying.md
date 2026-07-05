@@ -2,7 +2,7 @@
 
 Checks if the entity is currently parrying.
 
-Type ID: `lesbois:parrying`
+Type ID: `lebois:parrying`
 
 ### Fields
 
@@ -12,5 +12,5 @@ Type ID: `lesbois:parrying`
 
 ```json
 "condition": {
-    "type": "lesbois:parrying"
+    "type": "lebois:parrying"
 }
