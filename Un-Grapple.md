@@ -2,7 +2,7 @@
 
 Detaches the entity's grapple hook.
 
-Type ID: `lesbois:un_grapple`
+Type ID: `lebois:un_grapple`
 
 ### Fields
 
@@ -12,6 +12,6 @@ Type ID: `lesbois:un_grapple`
 
 ```json
 "entity_action": {
-    "type": "lesbois:un_grapple"
+    "type": "lebois:un_grapple"
 }
 ```
