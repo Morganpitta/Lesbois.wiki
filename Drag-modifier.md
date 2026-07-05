@@ -2,7 +2,7 @@
 
 Modifies the entities drag
 
-Type ID: `lesbois:drag_modifier`
+Type ID: `lebois:drag_modifier`
 
 ### Fields
 
@@ -17,7 +17,7 @@ Field | Type | Default | Description
 
 ```json
 {
-    "type": "lesbois:drag_modifier",
+    "type": "lebois:drag_modifier",
     "air_drag": 0.98,
     "friction": 0.95,
     "slide_mode": true,
