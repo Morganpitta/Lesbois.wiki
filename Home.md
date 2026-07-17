@@ -21,6 +21,8 @@ Here are the following datapack changes:
 * [Toss Coin](Toss-Coin)
 * [Un Grapple](Un-Grapple)
 * [Un Possess](Un-Possess)
+* [Save Snapshot](Save-Snapshot)
+* [Load Snapshot](Load-Snapshot)
 
 ### Conditions
 * [Grappling](Grappling)
