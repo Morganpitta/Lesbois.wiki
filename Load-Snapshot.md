@@ -9,7 +9,7 @@ Type ID: `lebois:load_snapshot`
 Field | Type | Default | Description
 ---|---|---|---
 `name` | [String](https://origins.readthedocs.io/en/latest/types/data_types/string/) | | The name of the snapshot
-`clear` | [Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean/) | false | If true, clears the snapshot after use
+`clear` | [Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean/) | `false` | If true, clears the snapshot after use
 
 ### Example
 
