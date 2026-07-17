@@ -6,12 +6,15 @@ Type ID: `lebois:save_snapshot`
 
 ### Fields
 
-*None.*
+Field | Type | Default | Description
+---|---|---|---
+`name` | [String](https://origins.readthedocs.io/en/latest/types/data_types/string/) | | The name of the snapshot
 
 ### Example
 
 ```json
 "entity_action": {
-    "type": "lebois:save_snapshot"
+    "type": "lebois:save_snapshot",
+    "name": "test"
 }
 ```
