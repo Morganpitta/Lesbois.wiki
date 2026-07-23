@@ -6,7 +6,7 @@ Type ID: `lebois:forced_flight`
 
 ### Fields
 
-`None.`
+*None.*
 
 ### Example
 
