@@ -13,6 +13,7 @@ Here are the following datapack changes:
 * [Speedometer](Speedometer)
 * [Shockwave](Shockwave)
 * [Wings](Wings)
+* [Forced Flight](Forced-Flight)
 
 ### Actions
 * [Possess](Possess)
